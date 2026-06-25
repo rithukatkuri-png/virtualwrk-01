@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Note Application</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="app-header-content">
+          <div>
+            <p class="eyebrow">Quick Note</p>
+            <h1>Capture thoughts instantly.</h1>
+            <p class="hero-copy">Create notes quickly, keep them organized, and access them all in one elegant workspace.</p>
+          </div>
+          <div class="header-pill">Fast • Clean • Responsive</div>
+        </div>
+      </header>
+
+      <main>
+        <section class="note-form-card">
+          <div class="card-heading">
+            <span class="section-label">Write a note</span>
+            <h2 id="formTitle">New Note</h2>
+          </div>
+          <textarea id="noteInput" placeholder="Type your note here..."></textarea>
+          <div class="form-footer">
+            <button id="saveButton">Save Note</button>
+              <button id="cancelEditButton" class="secondary-button hidden">Cancel</button>
+            <div id="messageArea" class="message"></div>
+          </div>
+        </section>
+
+        <section class="notes-list-card">
+          <div class="notes-list-header">
+            <h2>Saved Notes</h2>
+            <span id="noteCount">0 notes</span>
+          </div>
+          <div id="notesContainer" class="notes-grid"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
